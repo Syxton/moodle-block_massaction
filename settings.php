@@ -58,7 +58,7 @@ if ($hassiteconfig) {
         });
 
         // These are the formats supported by the maintainer.
-        $supportedformatsbydefault = ['weeks' => 1, 'topics' => 1, 'topcoll' => 1, 'onetopic' => 1, 'grid' => 1, 'tiles' => 1];
+        $supportedformatsbydefault = ['weeks' => 1, 'topics' => 1, 'topcoll' => 1, 'onetopic' => 1, 'grid' => 1, 'tiles' => 1, 'mimo' => 1];
 
         $settings->add(
             new admin_setting_configmulticheckbox(
