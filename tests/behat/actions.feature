@@ -46,14 +46,14 @@ Feature: Check if all the different type of actions of the mass actions block wo
     When I click on "Enable bulk editing" "button"
     And I click on "Test Activity1" "checkbox"
     And I click on "Make available" "button" in the "Mass Actions" "block"
-    Then I should see "Available but not shown on course page" in the "Test Activity1" "activity"
+    Then "Test Activity1" activity should be available but hidden from course page
     When I hide section "4"
     And I click on "Enable bulk editing" "button"
     And I click on "Test Activity4" "checkbox"
     And I click on "Test Activity5" "checkbox"
     And I click on "Make available" "button" in the "Mass Actions" "block"
-    And I should see "Available but not shown on course page" in the "Test Activity4" "activity"
-    And I should see "Available but not shown on course page" in the "Test Activity5" "activity"
+    And "Test Activity4" activity should be available but hidden from course page
+    And "Test Activity5" activity should be available but hidden from course page
     When I click on "Enable bulk editing" "button"
     And I click on "Test Activity5" "checkbox"
     And I click on "Hide" "button" in the "Mass Actions" "block"
