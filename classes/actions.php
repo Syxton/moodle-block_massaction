@@ -197,7 +197,8 @@ class actions {
         foreach ($duplicatedmods as $duplicatedmod) {
             if ($sectionnumber === false) {
                 $section = $modinfo->get_section_info($duplicatedmod->sectionnum);
-            } else { // Duplicate to a specific section.
+            } else {
+                // Duplicate to a specific section.
                 // Verify target.
                 if (!$section = $DB->get_record('course_sections', ['course' => $courseid, 'section' => $sectionnumber])) {
                     throw new moodle_exception('sectionnotexist', 'block_massaction');

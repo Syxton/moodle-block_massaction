@@ -22,6 +22,7 @@
  * @author     Philipp Memmel
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 $string['action_contentchangednotification'] = 'Send content changed notification';
 $string['action_delete'] = 'Delete';
 $string['action_duplicate'] = 'Duplicate';
