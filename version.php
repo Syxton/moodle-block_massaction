@@ -24,7 +24,7 @@
 
 defined('MOODLE_INTERNAL') || die;
 
-$plugin->version = 2026091400;
+$plugin->version = 2026113000;
 $plugin->requires  = 2026042000;
 $plugin->component = 'block_massaction';
 $plugin->maturity = MATURITY_STABLE;

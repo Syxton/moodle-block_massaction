@@ -33,16 +33,23 @@
  * @throws upgrade_exception
  */
 function xmldb_block_massaction_upgrade($oldversion, $block): bool {
-
-    if ($oldversion < 2022000000) { // Stand-in function.
+    // Stand-in function.
+    if ($oldversion < 2022000000) {
         upgrade_block_savepoint(true, 2022000000, 'massaction', false);
     }
 
-    if ($oldversion < 2023041700) { // Add onetopic, grid, and tiles support.
+    // Add onetopic, grid, and tiles support.
+    if ($oldversion < 2023041700) {
         block_massaction_add_supported_format('onetopic');
         block_massaction_add_supported_format('grid');
         block_massaction_add_supported_format('tiles');
         upgrade_block_savepoint(true, 2023041700, 'massaction', false);
+    }
+
+    // Add mimo support.
+    if ($oldversion < 2026113000) {
+        block_massaction_add_supported_format('mimo');
+        upgrade_block_savepoint(true, 2026113000, 'massaction', false);
     }
 
     return true;
